@@ -1,12 +1,28 @@
-# React + Vite
+# GitHub Profile Finder App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web application to search and view **GitHub user profiles**.  
+Simply enter a username to fetch profile details such as avatar, bio, repositories, and followers using the **GitHub API**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- Search GitHub users by username  
+- Display user profile details (avatar, bio, etc.)  
+- Show public repositories, followers & following  
+- Clean and responsive UI  
+- Deployed on Netlify  
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+- Frontend: React, JavaScript, Css  
+  API: [GitHub REST API](https://docs.github.com/en/rest)  
+- Hosting: Netlify  
+
+---
+## screenshots
+<img width="1280" height="638" alt="Screenshot 2025-08-22 133024" src="https://github.com/user-attachments/assets/d8d8c18b-1df0-45c6-a247-83abee147fcb" />
+
+## 📂 Project Structure
+
